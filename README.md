@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Data Science and Machine Learning**
 
-- 👨‍💻 All of my projects are available at [https://myportfolio2-tau.vercel.app/](https://myportfolio2-tau.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://myportfolio2-tau.vercel.app/](https://pranav-website-sigma.vercel.app/)
 
 - 📫 How to reach me **pranavkamathe198@gmail.com**
 
